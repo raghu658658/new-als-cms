@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+:root {
+  --background: #1d293d;
+  --foreground: #f1f5f9;
+  --background-alt: #e6e5e3;
+  --primary: #00a69c;
+  --secondary: #384252;
+  --tertiary: #384252;
+  --background-dark: #1d293d;
+  --border-color: #4a5568;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-author);
+  --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-besley);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-author);
+}
+
+/* Matches hackbox: markup uses font-besley but body/headings render as Author */
+.font-besley {
+  font-family: var(--font-author), Arial, Helvetica, sans-serif;
+}
+
+.font-author {
+  font-family: var(--font-author), Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hero title/subtitle entrance animation (matches hackbox ParallaxHero) */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 1s ease-out 0.3s both;
+}
+
+/* Admin panel: clean light UI isolated from public site styles */
+.admin-ui {
+  color: #0f172a;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.admin-ui h1,
+.admin-ui h2,
+.admin-ui h3,
+.admin-ui h4 {
+  color: #0f172a;
+}
+
+.admin-ui input,
+.admin-ui textarea,
+.admin-ui select {
+  color: #0f172a;
+}
+
+.admin-ui input::placeholder,
+.admin-ui textarea::placeholder {
+  color: #94a3b8;
+}

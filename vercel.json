@@ -1,0 +1,11 @@
+{
+  "experimentalServices": {
+    "als-api": {
+      "type": "web",
+      "root": "apps/api",
+      "entrypoint": "src/index.ts",
+      "routePrefix": "/",
+      "buildCommand": "npm install"
+    }
+  }
+}
